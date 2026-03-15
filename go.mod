@@ -1,4 +1,4 @@
-module github.com/<TON-USERNAME>/kordexinstaller
+module github.com/clydedc/kordexinstaller
 
 go 1.22
 
